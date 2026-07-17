@@ -1,0 +1,327 @@
+/* ===== BODY ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #f8fafc);
+    min-height: 100vh;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+/* ===== CARD ===== */
+
+.card {
+    border: none;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== INPUT ===== */
+
+.form-control {
+    height: 50px;
+    font-size: 16px;
+}
+
+/* ===== BUTTON ===== */
+
+.btn-primary {
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.btn-success {
+    font-weight: bold;
+}
+
+/* ===== PROGRESS BAR ===== */
+
+.progress {
+    height: 30px;
+    border-radius: 20px;
+}
+
+.progress-bar {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* ===== RESULT ===== */
+
+#result {
+    font-size: 18px;
+    color: green;
+    margin-top: 20px;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    margin-top: 60px;
+    font-size: 15px;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width:768px){
+
+    .card{
+        padding:20px !important;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    .input-group{
+        flex-direction:column;
+    }
+
+    .input-group .form-control{
+        width:100%;
+        margin-bottom:10px;
+    }
+
+    .input-group .btn{
+        width:100%;
+    }
+
+}
+.toast{
+
+    border-radius:15px;
+
+}
+.hero{
+
+    padding:80px 0;
+
+    text-align:center;
+
+}
+
+.hero h1{
+
+    font-weight:bold;
+
+}
+
+.hero p{
+
+    color:#555;
+
+}
+/* =======================
+   Dark Mode
+======================= */
+
+.dark-mode{
+
+    background:#121212 !important;
+
+    color:white !important;
+
+}
+
+.dark-mode .card{
+
+    background:#1e1e1e;
+
+    color:white;
+
+}
+
+.dark-mode .hero p{
+
+    color:#ddd;
+
+}
+
+.dark-mode .list-group-item{
+
+    background:#2c2c2c;
+
+    color:white;
+
+}
+/* ===============================
+   Responsive Design
+================================ */
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+
+        font-size: 2rem;
+
+    }
+
+    .hero p {
+
+        font-size: 1rem;
+
+    }
+
+    .input-group {
+
+        flex-direction: column;
+
+    }
+
+    .input-group input {
+
+        width: 100%;
+
+        border-radius: 8px !important;
+
+    }
+
+    .input-group button {
+
+        width: 100%;
+
+        margin-top: 10px;
+
+        border-radius: 8px !important;
+
+    }
+
+    .card {
+
+        margin-left: 10px;
+
+        margin-right: 10px;
+
+    }
+
+    #themeBtn {
+
+        margin-top: 10px;
+
+        margin-left: 0 !important;
+
+        width: 100%;
+
+    }
+
+}
+
+
+/* ===============================
+   Smooth Scrolling
+================================ */
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+/* ===============================
+   Button Hover
+================================ */
+
+.btn {
+
+    transition: 0.3s;
+
+}
+
+.btn:hover {
+
+    transform: translateY(-2px);
+
+}
+
+
+/* ===============================
+   Footer Links
+================================ */
+
+footer a {
+
+    text-decoration: none;
+
+}
+
+footer a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* ===============================
+   Download Progress
+================================ */
+
+.progress {
+
+    height: 28px;
+
+    border-radius: 20px;
+
+}
+
+.progress-bar {
+
+    font-weight: bold;
+
+}
+
+
+/* ===============================
+   Dark Mode
+================================ */
+
+.dark-mode {
+
+    background: #121212;
+
+    color: white;
+
+}
+
+.dark-mode .card {
+
+    background: #1e1e1e;
+
+    color: white;
+
+}
+
+.dark-mode .list-group-item {
+
+    background: #1e1e1e;
+
+    color: white;
+
+}
+
+.dark-mode .form-control {
+
+    background: #2b2b2b;
+
+    color: white;
+
+    border-color: #555;
+
+}
+
+.dark-mode .form-control::placeholder {
+
+    color: #bbb;
+
+}
